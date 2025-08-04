@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "zerodha-trading": {
+            "command": "node",
+            "args": [
+                "src/server.js"
+            ],
+            "env": {
+                "NODE_ENV": "production"
+            }
+        }
+    }
+}
